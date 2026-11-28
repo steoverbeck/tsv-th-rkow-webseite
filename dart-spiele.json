@@ -1,0 +1,61 @@
+{
+  "stand": "2026-11-28",
+  "quelle": "3K Darts (DVMV)",
+  "spiele": [
+    {
+      "datum": "2027-01-10T10:00",
+      "liga": "Bezirksklasse West 1",
+      "spieltag": "Spieltag 6",
+      "heim": "TSV Thürkow 2",
+      "heimPlatz": 2,
+      "gast": "Legendär Darts Schwerin 1",
+      "gastPlatz": 3,
+      "ort": "Sportlerheim TSV",
+      "adresse": "Zum Sportplatz 2, 17168 Thürkow"
+    },
+    {
+      "datum": "2027-01-10T11:00",
+      "liga": "Bezirksliga West 2",
+      "spieltag": "Spieltag 6",
+      "heim": "Horde 5",
+      "heimPlatz": 6,
+      "gast": "TSV Thürkow 1",
+      "gastPlatz": 1,
+      "ort": "Dartfabrik",
+      "adresse": "Schutower Str. 5 / Haus S20 / 1.OG, 18069 Rostock"
+    },
+    {
+      "datum": "2027-01-30T10:00",
+      "liga": "Bezirksliga West 2",
+      "spieltag": "Spieltag 7",
+      "heim": "TSV Thürkow 1",
+      "heimPlatz": 1,
+      "gast": "Salzhaffdarter 2",
+      "gastPlatz": 5,
+      "ort": "Sportlerheim TSV",
+      "adresse": "Zum Sportplatz 2, 17168 Thürkow"
+    },
+    {
+      "datum": "2027-02-20T10:00",
+      "liga": "Bezirksklasse West 1",
+      "spieltag": "Spieltag 8",
+      "heim": "TSV Thürkow 2",
+      "heimPlatz": 2,
+      "gast": "SV 90 Lohmen 4",
+      "gastPlatz": 4,
+      "ort": "Sportlerheim TSV",
+      "adresse": "Zum Sportplatz 2, 17168 Thürkow"
+    },
+    {
+      "datum": "2027-02-20T10:00",
+      "liga": "Bezirksliga West 2",
+      "spieltag": "Spieltag 8",
+      "heim": "KSG Lalendorf Steeldart 1",
+      "heimPlatz": 3,
+      "gast": "TSV Thürkow 1",
+      "gastPlatz": 1,
+      "ort": "Sporthalle Vogelsang",
+      "adresse": "Lindenstraße 8, 18279 Lalendorf OT Vogelsang"
+    }
+  ]
+}

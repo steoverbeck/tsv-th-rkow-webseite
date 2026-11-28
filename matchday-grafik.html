@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1080px; height: 1350px; background: #0a0a0a; font-family: "Segoe UI", Arial, sans-serif; color: #ececec; overflow: hidden; }
+  .rahmen { position: absolute; inset: 24px; border: 3px solid #d4af37; border-radius: 34px; background: radial-gradient(circle at 50% -10%, #3a2c0a 0%, #0d0d0d 55%); overflow: hidden; display: flex; flex-direction: column; }
+  .kopf { display: flex; align-items: center; gap: 28px; padding: 40px 50px 26px; }
+  .kopf img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 4px solid #d4af37; box-shadow: 0 0 40px rgba(212,175,55,.45); }
+  .klein { letter-spacing: 6px; text-transform: uppercase; color: #b8b8b8; font-size: 26px; }
+  .titel { font-size: 104px; font-weight: 900; letter-spacing: 10px; line-height: 1; background: linear-gradient(180deg, #f6d873, #d4af37 60%, #8f6d16); -webkit-background-clip: text; color: transparent; }
+  .linie { height: 3px; margin: 0 50px; background: linear-gradient(90deg, transparent, #d4af37, transparent); }
+  .liste { flex: 1; padding: 14px 50px 0; }
+  .spiel { display: grid; grid-template-columns: 130px 1fr; gap: 26px; align-items: center; padding: 20px 0; border-bottom: 1px solid #2a2a2a; }
+  .datum { background: linear-gradient(180deg, #f0c850, #d4af37); color: #111; border-radius: 18px; text-align: center; padding: 10px 0; font-weight: 900; line-height: 1.1; }
+  .datum .t { font-size: 22px; text-transform: uppercase; } .datum .z { font-size: 50px; } .datum .m { font-size: 22px; text-transform: uppercase; }
+  .meta { font-size: 22px; color: #a8a8a8; display: flex; gap: 12px; align-items: center; }
+  .heim, .ausw { font-size: 18px; font-weight: 800; letter-spacing: 2px; border-radius: 999px; padding: 2px 14px; }
+  .heim { background: #d4af37; color: #111; } .ausw { border: 2px solid #d4af37; color: #f0c850; }
+  .paar { font-size: 36px; font-weight: 800; margin: 4px 0 2px; }
+  .wir { color: #f0c850; } .vs { color: #8a8a8a; font-weight: 400; font-size: 26px; margin: 0 12px; } .pl { color: #8a8a8a; font-weight: 400; font-size: 22px; }
+  .ort { font-size: 21px; color: #a8a8a8; }
+  .fuss { display: flex; align-items: center; justify-content: space-between; background: #f2f2f2; padding: 16px 50px; color: #333; }
+  .fuss .txt { font-size: 22px; letter-spacing: 4px; text-transform: uppercase; } .fuss img { height: 92px; }
+  .web { font-size: 22px; font-weight: 700; color: #111; letter-spacing: 1px; }
+</style></head>
+<body><div class="rahmen">
+  <div class="kopf">
+    <img src="images/dart-logo.jpg" alt="">
+    <div><div class="klein">TSV Thürkow Darts</div><div class="titel">MATCHDAY</div><div class="klein" style="margin-top:6px">Die nächsten Ligaspiele · DVMV</div></div>
+  </div>
+  <div class="linie"></div>
+  <div class="liste">
+    <div class="spiel"><div class="datum"><div class="t">So</div><div class="z">10</div><div class="m">Jan</div></div><div>
+      <div class="meta"><span class="heim">HEIM</span>Bezirksklasse West 1 · Spieltag 6 · 10:00 Uhr</div>
+      <div class="paar"><span class="wir">TSV Thürkow 2</span> <span class="pl">(2.)</span><span class="vs">vs</span>Legendär Darts Schwerin 1 <span class="pl">(3.)</span></div>
+      <div class="ort">📍 Sportlerheim TSV, Zum Sportplatz 2, Thürkow</div></div></div>
+    <div class="spiel"><div class="datum"><div class="t">So</div><div class="z">10</div><div class="m">Jan</div></div><div>
+      <div class="meta"><span class="ausw">AUSWÄRTS</span>Bezirksliga West 2 · Spieltag 6 · 11:00 Uhr</div>
+      <div class="paar">Horde 5 <span class="pl">(6.)</span><span class="vs">vs</span><span class="wir">TSV Thürkow 1</span> <span class="pl">(1.)</span></div>
+      <div class="ort">📍 Dartfabrik, Schutower Str. 5, Rostock</div></div></div>
+    <div class="spiel"><div class="datum"><div class="t">Sa</div><div class="z">30</div><div class="m">Jan</div></div><div>
+      <div class="meta"><span class="heim">HEIM</span>Bezirksliga West 2 · Spieltag 7 · 10:00 Uhr</div>
+      <div class="paar"><span class="wir">TSV Thürkow 1</span> <span class="pl">(1.)</span><span class="vs">vs</span>Salzhaffdarter 2 <span class="pl">(5.)</span></div>
+      <div class="ort">📍 Sportlerheim TSV, Zum Sportplatz 2, Thürkow</div></div></div>
+    <div class="spiel"><div class="datum"><div class="t">Sa</div><div class="z">20</div><div class="m">Feb</div></div><div>
+      <div class="meta"><span class="ausw">AUSWÄRTS</span>Bezirksliga West 2 · Spieltag 8 · 10:00 Uhr</div>
+      <div class="paar">KSG Lalendorf 1 <span class="pl">(3.)</span><span class="vs">vs</span><span class="wir">TSV Thürkow 1</span> <span class="pl">(1.)</span></div>
+      <div class="ort">📍 Sporthalle Vogelsang, Lindenstraße 8, Lalendorf</div></div></div>
+    <div class="spiel" style="border-bottom:0"><div class="datum"><div class="t">Sa</div><div class="z">20</div><div class="m">Feb</div></div><div>
+      <div class="meta"><span class="heim">HEIM</span>Bezirksklasse West 1 · Spieltag 8 · 10:00 Uhr</div>
+      <div class="paar"><span class="wir">TSV Thürkow 2</span> <span class="pl">(2.)</span><span class="vs">vs</span>SV 90 Lohmen 4 <span class="pl">(4.)</span></div>
+      <div class="ort">📍 Sportlerheim TSV, Zum Sportplatz 2, Thürkow</div></div></div>
+  </div>
+  <div class="fuss"><div><div class="txt">Powered by</div><div class="web">tsv-thürkow.de/dart</div></div><img src="images/sponsor-blacksoil.png" alt="Black Soil"></div>
+</div></body></html>
