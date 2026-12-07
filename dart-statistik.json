@@ -1,6 +1,6 @@
 {
   "saison": "2026 - 2027",
-  "stand": "2026-11-28",
+  "stand": "2026-12-07",
   "quelle": "3K Darts (DVMV)",
   "mannschaften": [
     "TSV Thürkow 1",
@@ -18,6 +18,16 @@
       "average": 44.78
     },
     {
+      "name": "Vanessa Grewe",
+      "team": "TSV Thürkow 1",
+      "siege": 13,
+      "spiele": 16,
+      "legsPlus": 42,
+      "legsMinus": 21,
+      "siegquote": 81.25,
+      "average": 48.06
+    },
+    {
       "name": "Christian Wego",
       "team": "TSV Thürkow 2",
       "siege": 3,
@@ -28,14 +38,14 @@
       "average": 48.05
     },
     {
-      "name": "Vanessa Grewe",
+      "name": "Alexander Schönfelder",
       "team": "TSV Thürkow 1",
-      "siege": 9,
-      "spiele": 12,
-      "legsPlus": 30,
-      "legsMinus": 20,
-      "siegquote": 75,
-      "average": 47.23
+      "siege": 2,
+      "spiele": 3,
+      "legsPlus": 6,
+      "legsMinus": 6,
+      "siegquote": 66.67,
+      "average": 42.31
     },
     {
       "name": "Steffen Overbeck",
@@ -50,32 +60,32 @@
     {
       "name": "Jon Kolzer",
       "team": "TSV Thürkow 1",
-      "siege": 7,
-      "spiele": 12,
-      "legsPlus": 29,
-      "legsMinus": 19,
-      "siegquote": 58.33,
-      "average": 53.99
+      "siege": 10,
+      "spiele": 16,
+      "legsPlus": 39,
+      "legsMinus": 23,
+      "siegquote": 62.5,
+      "average": 53.69
     },
     {
       "name": "Sascha Diehn",
       "team": "TSV Thürkow 1",
-      "siege": 4,
-      "spiele": 8,
-      "legsPlus": 13,
-      "legsMinus": 17,
+      "siege": 5,
+      "spiele": 10,
+      "legsPlus": 18,
+      "legsMinus": 20,
       "siegquote": 50,
-      "average": 46.89
+      "average": 48.2
     },
     {
       "name": "David Grewe",
       "team": "TSV Thürkow 1",
-      "siege": 5,
-      "spiele": 11,
-      "legsPlus": 23,
-      "legsMinus": 20,
-      "siegquote": 45.45,
-      "average": 49.26
+      "siege": 6,
+      "spiele": 14,
+      "legsPlus": 29,
+      "legsMinus": 28,
+      "siegquote": 42.86,
+      "average": 48.16
     },
     {
       "name": "Axel Brüdigam",
@@ -108,16 +118,6 @@
       "average": 35.62
     },
     {
-      "name": "Hannes Grewe",
-      "team": "TSV Thürkow 1",
-      "siege": 0,
-      "spiele": 4,
-      "legsPlus": 2,
-      "legsMinus": 12,
-      "siegquote": 0,
-      "average": 45.01
-    },
-    {
       "name": "Nick Dobbertin",
       "team": "TSV Thürkow 2",
       "siege": 0,
@@ -128,14 +128,14 @@
       "average": 44.37
     },
     {
-      "name": "Alexander Schönfelder",
+      "name": "Hannes Grewe",
       "team": "TSV Thürkow 1",
       "siege": 0,
-      "spiele": 1,
-      "legsPlus": 0,
-      "legsMinus": 3,
+      "spiele": 5,
+      "legsPlus": 3,
+      "legsMinus": 15,
       "siegquote": 0,
-      "average": 36.63
+      "average": 42.77
     },
     {
       "name": "Conny Voigt",
@@ -158,6 +158,16 @@
       "legsMinus": 4,
       "siegquote": 100,
       "average": 46.69
+    },
+    {
+      "paar": "Jon Kolzer & Alexander Schönfelder",
+      "team": "TSV Thürkow 1",
+      "siege": 1,
+      "spiele": 1,
+      "legsPlus": 6,
+      "legsMinus": 2,
+      "siegquote": 100,
+      "average": 49.59
     },
     {
       "paar": "Christian Wego & Ben Behn",
@@ -190,6 +200,16 @@
       "average": 47.85
     },
     {
+      "paar": "David Grewe & Sascha Diehn",
+      "team": "TSV Thürkow 1",
+      "siege": 2,
+      "spiele": 3,
+      "legsPlus": 11,
+      "legsMinus": 6,
+      "siegquote": 66.67,
+      "average": 45.46
+    },
+    {
       "paar": "Hannes Behn & Axel Brüdigam",
       "team": "TSV Thürkow 2",
       "siege": 4,
@@ -200,14 +220,14 @@
       "average": 42.36
     },
     {
-      "paar": "David Grewe & Sascha Diehn",
+      "paar": "Vanessa Grewe & Hannes Grewe",
       "team": "TSV Thürkow 1",
       "siege": 1,
       "spiele": 2,
-      "legsPlus": 5,
-      "legsMinus": 6,
+      "legsPlus": 8,
+      "legsMinus": 5,
       "siegquote": 50,
-      "average": 45.41
+      "average": 47.7
     },
     {
       "paar": "Niklas Overbeck & Christian Wego",
@@ -270,26 +290,6 @@
       "average": 44.72
     },
     {
-      "paar": "Vanessa Grewe & Hannes Grewe",
-      "team": "TSV Thürkow 1",
-      "siege": 0,
-      "spiele": 1,
-      "legsPlus": 2,
-      "legsMinus": 3,
-      "siegquote": 0,
-      "average": 43.51
-    },
-    {
-      "paar": "Alexander Schönfelder & Hannes Grewe",
-      "team": "TSV Thürkow 1",
-      "siege": 0,
-      "spiele": 1,
-      "legsPlus": 0,
-      "legsMinus": 6,
-      "siegquote": 0,
-      "average": 41.6
-    },
-    {
       "paar": "Steffen Overbeck & Nick Dobbertin",
       "team": "TSV Thürkow 2",
       "siege": 0,
@@ -298,6 +298,16 @@
       "legsMinus": 3,
       "siegquote": 0,
       "average": 40.93
+    },
+    {
+      "paar": "Alexander Schönfelder & Hannes Grewe",
+      "team": "TSV Thürkow 1",
+      "siege": 0,
+      "spiele": 2,
+      "legsPlus": 0,
+      "legsMinus": 12,
+      "siegquote": 0,
+      "average": 37.13
     },
     {
       "paar": "Niklas Overbeck & Hannes Behn",
